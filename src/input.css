@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+#hoverdiv:hover {
+  color: #159cdd;
+  cursor: pointer;
+}
+#hoverdiv:hover #hovertxt {
+  color: white;
+}
+#active {
+  color: #159cdd;
+  cursor: pointer;
+}
+#hoverdivv:hover #hovertext {
+  color: #159cdd;
+  cursor: pointer;
+  transition: all ease-in-out 0.4s;
+}
+#hoverdivv:hover #hoversvg {
+  color: #159cdd;
+  background-color: white;
+  border-radius: 70px;
+  border-color: #159cdd;
+  cursor: pointer;
+  transition: all ease-in-out 0.4s;
+}
+#svgtext:hover #svg {
+  color: white;
+  background-color: #159cdd;
+  transition: all ease-in-out 0.4s;
+}
+#svgtext:hover #containersvg {
+  background-color: #159cdd;
+  color: white;
+  transition: all ease-in-out 0.4s;
+}
+
+html {
+  scroll-behavior: smooth;
+}

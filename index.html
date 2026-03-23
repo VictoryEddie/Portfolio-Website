@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codeve</title>
+  <link href="src/output.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <aside
+    class="hidden lg:block flex flex-col items-center fixed top-0 left-0 bottom-0 bg-[#040a15] w-[25%] overflow-y-auto">
+    <div class="flex flex-col items-center py-[5px]">
+      <img class="w-[110px] h-[110px] rounded-[110px] border-[7px] border-[#292e36]" src="images/profile-img.jpg"
+        alt="" />
+      <h1 class="text-white text-[25px] font-[600] mt-[20px] text-center">
+        Victory Edwin
+      </h1>
+    </div>
+    <div class="flex flex-row gap-[15px] justify-center pt-[15px]">
+      <div class="hover:bg-[#159cdd] text-white py-[9px] px-[11px] bg-[#292e36] rounded-[20px]">
+        <a href="https://x.com/edwin_trades?s=09"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+      <div class="hover:bg-[#159cdd] text-white py-[9px] px-[11px] bg-[#292e36] rounded-[20px]">
+        <a href="https://wa.me/qr/DPPQIGYJUZMVC1"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <div class="hover:bg-[#159cdd] text-white py-[9px] px-[11px] bg-[#292e36] rounded-[20px]">
+        <a href="https://www.linkedin.com/in/ejike-edwin/"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+      <div class="hover:bg-[#159cdd] text-white py-[9px] px-[11px] bg-[#292e36] rounded-[20px]">
+        <a href="https://www.instagram.com/eduwin124?igsh=NHk5cjQ4ZmM3emFt&utm_source=qr"><i
+            class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="text-gray-400 w-[100%] text-[17px] py-[30px] px-[30px] text-left">
+      <div id="hoverdiv" class="flex flex-row py-[26px]">
+        <a href="#home">
+          <div class="flex flex-row ">
+            <i class="fa-regular fa-house font-[100] pr-[40px]"></i>
+            <h1 id="hovertxt" class="mt-[-6px]">Home</h1>
+          </div>
+      </div>
+      </a>
+
+      <div id="hoverdiv" class="flex flex-row py-[26px] w-[100%] ">
+        <a href="#aboutme">
+          <div class="flex flex-row ">
+            <i class="fa-solid fa-user-tie font-[100] pr-[40px]"></i>
+            <h1 id="hovertxt" class="mt-[-6px] ">About</h1>
+          </div>
+        </a>
+
+
+      </div>
+
+      <div id="hoverdiv" class="flex flex-row py-[26px]">
+        <a href="#portfolio">
+          <div class="flex flex-row ">
+            <i class="fa-solid fa-code font-[100] pr-[40px]"></i>
+            <h1 id="hovertxt" class="mt-[-6px]">Portfolio</h1>
+          </div>
+      </div>
+      </a>
+
+      <div id="hoverdiv" class="flex flex-row py-[26px]">
+        <a href="#services">
+          <div class="flex flex-row ">
+            <i class="fa-solid fa-server font-[100] pr-[40px]"></i>
+            <h1 id="hovertxt" class="mt-[-6px]">Services</h1>
+          </div>
+      </div>
+      </a>
+
+      <div id="hoverdiv" class="flex flex-row py-[26px]">
+        <a href="#contact">
+          <div class="flex flex-row ">
+            <i class="fa-regular fa-message font-[100] pr-[40px]"></i>
+            <h1 id="hovertxt" class="mt-[-6px]">Contact</h1>
+          </div>
+      </div>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Second Area -->
+
+  <section class="w-full lg:ml-[25%] lg:w-[75%] h-auto">
+
+    <!-- First Section -->
+
+    <section id="home"
+      class="bg-[url(../images/hero-bg.jpg)] h-[100vh] bg-cover bg-center bg-blend-darken bg-[#0000007b]">
+
+      <p class="pl-[25px] pt-[260px] lg:pt-[200px] text-[40px] lg:text-[70px] text-white font-[600]">
+        Victory Edwin
+      </p>
+      <p class="pl-[25px] mt-[-8px] text-[20px] lg:text-[30px] text-white font-[600]">
+        I am a <span class="typed relative inline-block underline-txt"
+          data-typed-items="Developer, Freelancer, Designer, Critique of art"></span>
+      </p>
+    </section>
+
+    <!-- Second Section -->
+    <section id="aboutme" class="my-[100px] px-[10px]">
+      <h1 class="text-[30px] font-[700] pb-[15px]">About Me</h1>
+      <div class="h-[3px] w-[70px] bg-[#159cdd] rounded-[10px] mb-[20px]"></div>
+
+      <p class="w-[100%]">
+        Hello there! I am a passionate about blending creativity and technology to craft meaningful digital experiences.
+        With a background rooted in IT and Web Development, I enjoy turning ideas into clean, functional designs and
+        solving complex problems behind the scenes.
+      </p>
+
+
+      <div class="flex flex-col lg:flex-row">
+        <div class="mt-[60px]">
+          <img src="images/profile-img.jpg" class="w-full bg-center max-w-[300px] h-auto lg:h-[250px] mx-auto lg:mx-0"
+            alt="" />
+        </div>
+        <div class="mt-[60px] ml-[25px] flex flex-col w-[90%]">
+          <h1 class="text-[25px] font-[600]">Andriod & Web Developer.</h1>
+          <p class="text-[17px] font-[400] leading-[25px] italic py-[18px]">
+            Want to know me better?, Here you go.
+          </p>
+
+
+          <div class="flex flex-col lg:flex-row gap-5 lg:gap-[0px] w-[100%]">
+            <div class="flex flex-col w-[100%]">
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Birthday:</span>
+                <span class="pl-[10px]"> 2 July</span>
+              </p>
+
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Website:</span>
+                <span class="pl-[10px]"> www.lorem.com</span>
+              </p>
+
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Phone:</span>
+                <span class="pl-[10px]"> +234 91 3063 5266</span>
+              </p>
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">City:</span>
+                <span class="pl-[10px]"> PortHarcourt, Rivers</span>
+              </p>
+            </div>
+
+            <div class="flex flex-col w-[100%]">
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Degree:</span>
+                <span class="pl-[10px]"> B.sc</span>
+              </p>
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Email:</span>
+                <span class="pl-[10px]"> viceddie124@gmail.com</span>
+              </p>
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Freelance:</span>
+                <span class="pl-[10px]"> Available</span>
+              </p>
+              <p class="my-[10px]">
+                <i class="fa-solid fa-angle-right text-[#159cdd] font-[100]"></i>
+                <span class="font-[700] text-[17px]">Full Time:</span>
+                <span class="pl-[10px]"> Available</span>
+              </p>
+            </div>
+          </div>
+          <p class="pt-[20px] pb-[80px] w-[100%]">
+            I believe technology should serve people making life easier, more connected, and full of possibilities. That
+            mindset drives everything I do, whether I’m building websites, troubleshooting networks, or curating music
+            playlists.
+            Thanks for stopping by, I’m always excited to connect, collaborate, and share what I’ve learned along the
+            way.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="grid grid-cols-1 lg:grid-cols-3 mx-[10px] my-[100px] gap-[10px] lg:gap-0">
+      <div class="flex w-full lg:w-[70%]">
+        <i class="fa-solid fa-book-journal-whills text-[40px] mr-[10px]"> </i>
+
+        <div class=" flex flex-row">
+          <p class="text-[45px] font-[700] mt-[-20px]">15</p>
+          <p
+            class="text-[20px] lg:text-[15px] relative top-[7px] lg:top-[15px] left-[10px] font-[700] text-[#4a4e53a9]">
+            Live Projects
+          </p>
+        </div>
+      </div>
+
+      <div class="flex w-full lg:w-[70%]">
+        <i class="fa-regular fa-face-smile text-[40px] mr-[5px]"> </i>
+        <div class="flex flex-row">
+          <p class="text-[45px] font-[700] mt-[-20px]">10</p>
+          <p
+            class="text-[20px] lg:text-[15px] relative top-[7px] lg:top-[15px] left-[10px] font-[700] text-[#4a4e53a9]">
+            Happy Clients
+          </p>
+        </div>
+      </div>
+
+      <div class="flex w-full lg:w-[100%]">
+        <i class="fa-regular fa-headphones text-[40px] mr-[5px]"> </i>
+        <div class="flex flex-row">
+          <p class="text-[45px] font-[700] mt-[-7px]">1558</p>
+          <p
+            class="text-[20px] lg:text-[15px] relative top-[18px] lg:top-[20px] left-[10px] font-[700] text-[#4a4e53a9]">
+            Hours of Support
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Third Section -->
+
+    <section class="px-[10px] bg-[#f4fbfc] pb-[10px]">
+      <h1 class="text-[30px] font-[700] pb-[15px]">Skills</h1>
+      <div class="h-[3px] w-[40px] bg-[#159cdd] rounded-[10px] mb-[20px]"></div>
+      <p>
+        Technical expertise and tools that power my work across web development and IT
+      </p>
+
+      <div class="flex flex-col lg:flex-row gap-[10px] my-[60px]">
+        <div class="w-full lg:w-[50%]">
+          <div>
+
+            <div class="flex justify-between w-[100%] pr-4 pb-2">
+              <p>HTML</p>
+              <p>100%</p>
+            </div>
+
+            <div class="relative w-full lg:w-[35vw] pb-[40px]">
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-blue-400"></div>
+              <div class="absolute top-0 left-0 h-[10px] w-[70%] bg-blue-400"></div>
+            </div>
+          </div>
+          <div>
+
+            <div class="flex justify-between w-full pr-4 pb-2">
+              <p>CSS</p>
+              <p>100%</p>
+            </div>
+
+            <div class="relative w-[100%] lg:w-[35vw] pb-[40px]">
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-blue-400"></div>
+              <div class="absolute top-0 left-0 h-[10px] w-[70%] bg-blue-400"></div>
+            </div>
+          </div>
+          <div>
+
+            <div class="flex justify-between w-full pr-4 pb-2">
+              <p>Javascript</p>
+              <p>60%</p>
+            </div>
+
+            <div class="relative w-[100%] lg:w-[35vw] pb-[40px]">
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-gray-400"></div>
+              <div class="absolute top-0 left-0 h-[10px] w-[60%] bg-blue-400"></div>
+            </div>
+          </div>
+        </div>
+        <div class="w-full lg:w-[50%]">
+          <div>
+
+            <div class="flex justify-between w-full pr-4 pb-2">
+              <p>Andriod</p>
+              <p>70%</p>
+            </div>
+
+            <div class="relative w-[100%] lg:w-[35vw] pb-[40px]">
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-gray-400"></div>
+              <div class="absolute top-0 left-0 h-[10px] w-[70%] bg-blue-400"></div>
+            </div>
+          </div>
+          <div>
+
+            <div class="flex justify-between w-full pr-4 pb-2">
+              <p>HTML</p>
+              <p>100%</p>
+            </div>
+
+            <div class="relative w-[100%] lg:w-[35vw] pb-[40px]">
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-gray-400"></div>
+              <div class="absolute top-0 left-0 h-[10px] w-[100%] bg-blue-400"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fourth Section -->
+    <section id="portfolio" class="px-[10px] bg-[white] pb-[10px]">
+      <h1 class="text-[30px] font-[700] pb-[15px]">Portfolio</h1>
+      <div class="h-[3px] w-[60px] bg-[#159cdd] rounded-[10px] mb-[20px]"></div>
+      <p class="pb-[50px]">
+        Come check out some of the projects I've built, Click around for live demos, the code on GitHub, and stories
+        about what went into making them. Let's chat about creating something awesome together!
+      </p>
+      <div class="flex gap-[30px] justify-center" id="portfolio-filters">
+        <button id="active" class="hover:text-[#159cdd]" data-filter="all">ALL</button>
+        <button class="hover:text-[#159cdd]" data-filter="web">WEB</button>
+        <button class="hover:text-[#159cdd]" data-filter="android">ANDRIOD</button>
+      </div>
+      <div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[30px] my-[40px] mx-[30px]">
+          <div class="portfolio-item" data-category="web">
+            <img src="images/OliveCollectionSnippet.avif" class="h-[250px] w-fit" alt="" />
+          </div>
+          <div class="portfolio-item" data-category="web">
+            <img src="images/LunarLatteSnippet.avif" class="h-[250px] w-fit" alt="" />
+          </div>
+          <div class="portfolio-item" data-category="android">
+            <img src="images/OliveCollectionSnippet.avif" class="h-[250px] w-fit" alt="" />
+          </div>
+          <div class="portfolio-item" data-category="other">
+            <img src="images/profile-img.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="px-[10px] bg-[#f4fbfc] pb-[10px] pt-[50px] mb-[100px]">
+      <h1 class="text-[30px] font-[700] pb-[15px]">Services</h1>
+      <div class="h-[3px] w-[60px] bg-[#159cdd] rounded-[10px] mb-[20px]"></div>
+      <p class="font-[400]">
+        Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+        aliquid fuga eum quidem. Sit sint consectetur velit.
+      </p>
+      <p class="font-[400] mb-[70px]">
+        Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias
+        ea. Quia fugiat sit in iste officiis commodi quidem hic quas.
+      </p>
+
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-[10px] w-full">
+        <div id="hoverdivv" class="flex flex-row py-[30px]">
+          <div class="mr-[10px]  h-[50px]  w-[50px] text-white ">
+            <div id="hoversvg"
+              class=" text-white py-[13px] px-[15px] bg-[#159cdd] border-[1px] border-[#159cdd] rounded-[50px]">
+              <i class="fa-solid fa-globe text-[20px] text-center pr-[5px]"></i>
+            </div>
+          </div>
+          <div>
+            <p id="hovertext" class="text-[18px] font-[600] pb-[20px]">Web Design & Development</p>
+            <p class="text-[15px]">I Design and Develop Websites <br> Ensuring Seamless, responsive and lite websites.
+              <br>For both Commercial and Proffessional Business.
+            </p>
+          </div>
+        </div>
+
+        <div id="hoverdivv" class="flex flex-row py-[30px]">
+          <div class="mr-[10px]  h-[50px]  w-[50px] text-white ">
+            <div id="hoversvg"
+              class=" text-white py-[13px] px-[15px] bg-[#159cdd] border-[1px] border-[#159cdd] rounded-[50px]">
+              <i class="fa-brands fa-android text-[20px] text-center pr-[7px]"></i>
+            </div>
+          </div>
+          <div>
+            <p id="hovertext" class="text-[18px] font-[600] pb-[20px]">Andriod Design & Development</p>
+            <p class="text-[15px]">I Design and Develop Andriod Applications <br> Ensuring Seamless, responsive and lite
+              Applications. <br>For both Commercial and Proffessional Business.</p>
+          </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="px-[15px] bg-[#fefeff]">
+      <h1 class="text-[30px] font-[700] pb-[15px]">Contact</h1>
+      <div class="h-[3px] w-[60px] bg-[#159cdd] rounded-[10px] mb-[20px]"></div>
+      <p class="pb-[50px]">
+        Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+      </p>
+
+
+      <div class="flex flex-col lg:flex-row gap-[30px]">
+
+        <aside
+          class="flex flex-col w-full lg:w-[40%] mb-[100px]  py-[30px] px-[30px]  shadow-lg shadow-black-500/50 rounded-[10px]">
+
+          <div class=" flex flex-row text-black">
+            <div id="containersvg" class="w-[40px] rounded-[50px] py-[10px] px-[23px] bg-[#edf8fd]">
+              <i id="svg" class="fa-solid fa-phone relative right-[17px] text-[30px] text-[#159cdd] "></i>
+            </div>
+            <div class="pl-[10px]">
+              <a href="tel:+2349130635266" target="_blank">
+                <p>Call me</p>
+                <p>+234 91 3063 5266</p>
+              </a>
+            </div>
+          </div>
+
+
+          <div class=" flex flex-row text-black my-[30px]">
+            <div id="containersvg" class="w-[40px] rounded-[50px] py-[10px] px-[23px] bg-[#edf8fd]">
+              <i id="svg" class="fa-solid fa-envelope relative right-[17px] text-[30px] text-[#159cdd]"></i>
+            </div>
+            <div id="svgtext" class="pl-[10px]">
+              <a href="mailto:viceddie124@gmail.com" target="_blank">
+                <p>Email me</p>
+                <p>viceddie124@gmail.com</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="mb-[50px]">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d465.40661061314984!2d7.041567493090835!3d4.827555039109023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sng!4v1770046546126!5m2!1sen!2sng"
+              width="290" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </aside>
+
+        <!-- Messaging Section -->
+
+        <section
+          class="flex flex-col w-full lg:w-[57%] h-auto lg:h-[101vh] rounded-[10px] py-[20px] px-[20px] shadow-lg shadow-black-500/50">
+          <form onsubmit="whatsapp(e)">
+
+
+            <div class="flex flex-col lg:flex-row gap-[13px]">
+              <div class="flex flex-col lg:mr-[20px] w-full lg:w-[50%]">
+                <h1 class="pb-[10px]">Your Name</h1>
+                <input class="h-[45px] w-[100%] mb-[20px]  rounded-[5px] border-[1px] border-[#159cdd] px-[10px]"
+                  type="text" id="first-name" name="first-name" />
+              </div>
+              <div class="flex flex-col w-full lg:w-[50%]">
+                <h1 class="pb-[10px]">Your Email</h1>
+                <input class="h-[45px] w-[100%] mb-[20px]  rounded-[5px] border-[1px] border-[#159cdd] px-[10px]"
+                  type="email" id="email" name="email" />
+              </div>
+            </div>
+
+            <div class="flex flex-col w-[100%]">
+              <h1 class="pb-[10px]">Subject</h1>
+              <input class="h-[45px] w-[100%] mb-[20px]  rounded-[5px] border-[1px] border-[#159cdd] px-[10px]"
+                type="text" id="subject" name="subject" />
+            </div>
+
+            <div class="flex flex-col w-[100%]">
+              <h1 class="pb-[10px]">Message</h1>
+              <textarea class="border-[1px] border-[#159cdd]" rows="8" name="message" id="message"></textarea>
+            </div>
+
+            <div class="text-center mt-[20px]">
+              <button id="submit-btn" type="submit"
+                class="bg-[#159cdd] text-white py-[20px] px-[30px] rounded-[30px] font-[500]">Send Message</button>
+            </div>
+
+          </form>
+
+
+
+
+        </section>
+
+
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+
+    <section class="bg-[#edf8fd] h-[60px] w-[100%]">
+      <div class="text-center pt-[15px]">
+        <p>&copy; Copyright <span class="font-[700] pr-[5px]"> <a
+              href="https://personal-website-flax-one-66.vercel.app/">Victory</a></span> All Rights Reserved</p>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- The End of the Second area code. -->
+    <script src="index.js"></script>
+  </section>
+</body>
+
+</html>
